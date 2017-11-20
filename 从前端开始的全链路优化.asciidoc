@@ -1,4 +1,4 @@
-一、页面的优化
+> 一、页面的优化
  1、DOM优化
    减少DOM数量，优化DOM结构，减少DOM渲染的时长
  2、css、js优化
@@ -35,12 +35,6 @@
    Last-Modified/If-Modified-Since（协商缓存）标示这个响应资源的最后修改时间。web服务器在响应请求时，告诉浏览器资源的最后修改时间，要配合Cache-Control使用。
    Etag/If-None-Match（协商缓存）web服务器响应请求时，告诉浏览器当前资源在服务器的唯一标识（生成规则由服务器决定），要配合Cache-Control使用。
    同时存在时优先级 Cache-Control > Expires  Etag > Last-Modified 
-
-
-
-
-
-
 
 参考文章：
  https://segmentfault.com/a/1190000006741200
